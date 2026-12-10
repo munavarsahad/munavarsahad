@@ -1,16 +1,32 @@
-## Hi there 👋
+# Munavar Sahad – eCommerce, SEO, Digital Marketing & AI Automation Specialist in Dubai, UAE
 
-<!--
-**munavarsahad/munavarsahad** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Munavar Sahad is a Dubai-based specialist serving businesses across the UAE, giving equal weight to four connected disciplines: eCommerce, SEO, digital marketing and AI automation.
 
-Here are some ideas to get you started:
+## eCommerce
+Shopify and WooCommerce store builds for UAE businesses, product catalogues, Google Merchant Center feeds, and checkout and conversion improvements.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## SEO
+Technical and on-page SEO, structured data, content planning, and visibility in AI-driven search results.
+
+## Digital Marketing
+Meta Ads and Google Ads campaigns, GA4 measurement, and email and WhatsApp messaging flows.
+
+## AI Automation
+AI agents and workflow automation that sit beside a team and help it get more done, with CRM and reporting connections.
+
+## Links
+- Website: [munavarsahad.pro](https://www.munavarsahad.pro)
+- LinkedIn: [linkedin.com/in/munavarsahad](https://www.linkedin.com/in/munavarsahad)
+
+
+
+
+
+
+
+
+
+
+
+
+
