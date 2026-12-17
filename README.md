@@ -18,6 +18,13 @@ AI agents and workflow automation that sit beside a team and help it get more do
 - Website: [munavarsahad.pro](https://www.munavarsahad.pro)
 - SEO specialist in Dubai: https://www.munavarsahad.pro/p/seo-specialist-dubai
 - n8n automation in Dubai: https://www.munavarsahad.pro/expertise/n8n
+- NetSuite API integration UAE: https://www.munavarsahad.pro/api-integration
+- GA4 consultant in Dubai: https://www.munavarsahad.pro/expertise/analytics
+- eCommerce consultant in Dubai and the UAE: https://www.munavarsahad.pro/p/ecommerce-consultant-uae
+- Meta Ads expert in Dubai: https://www.munavarsahad.pro/expertise/marketing
+
+
+
 - LinkedIn: [linkedin.com/in/munavarsahad](https://www.linkedin.com/in/munavarsahad)
 
 
