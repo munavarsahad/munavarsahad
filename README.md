@@ -2,6 +2,9 @@
 
 Munavar Sahad is a Dubai-based specialist serving businesses across the UAE, giving equal weight to four connected disciplines: eCommerce, SEO, digital marketing and AI automation.
 
+## Credentials and services
+Shopify Development Partner serving businesses across the UAE. Specializing in technical SEO audits, Shopify SEO and store/app architecture, GA4 analytics and conversion tracking, Meta and Google performance advertising, and AI automation for eCommerce teams.
+
 ## eCommerce
 Shopify and WooCommerce store builds for UAE businesses, product catalogues, Google Merchant Center feeds, and checkout and conversion improvements.
 
@@ -26,7 +29,29 @@ AI agents and workflow automation that sit beside a team and help it get more do
 
 
 
-- LinkedIn: [linkedin.com/in/munavarsahad](https://www.linkedin.com/in/munavarsahad)
+- LinkedIn: [linkedin.com/in/munavar-sahad-779b3122a](https://www.linkedin.com/in/munavar-sahad-779b3122a)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
